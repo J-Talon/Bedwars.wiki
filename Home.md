@@ -1,6 +1,9 @@
 Welcome to the Bedwars wiki!
 
-Instructions are provided in the plugin: Just load it up and look for the Instructions.txt file.
+Minecraft Version: 1.8.9
+Platform: Spigot
+
+Instructions for use are provided in the plugin: Just load it up and look for the Instructions.txt file.
 
 Commands:
 
