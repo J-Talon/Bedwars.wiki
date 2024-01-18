@@ -7,7 +7,7 @@ Options:
 ***
 
 _Whether a team should be registered into the game. Useful if you don't want a certain team in a game. Default false._
-Create Team: Boolean
+* Create Team: Boolean
 
 Forge:
 * x, y, z: The coordinates for where the team's forge should be. There is a 3 block pickup distance by default for sharing resources.
