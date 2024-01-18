@@ -3,16 +3,5 @@ Welcome to the Bedwars wiki!
 Minecraft Version: 1.8.9
 Platform: Spigot
 
-Instructions for use are provided in the plugin: Just load it up and look for the Instructions.txt file.
-
-Commands:
-
-/setup Sets up the arena in preparation for a game. Can be overridden with another /setup if changes are needed.
-
-/register Opens up a GUI for players to join a team.
-
-/start Starts the game, if possible.
-
-/unregister Unregisters the current player, if possible.
-
-/endgame Manually ends the game if it is running.
+This is an attempt at a recreation of an older version of Hypixel Bedwars, with as much accuracy to the original game as possible.
+See the other pages in this wiki for how to use the plugin.
